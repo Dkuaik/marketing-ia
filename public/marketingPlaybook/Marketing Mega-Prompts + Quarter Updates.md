@@ -1,0 +1,92 @@
+exclude-from-graph-view:: true
+
+- 👋 Hi
+  This is Marketing Mega-Prompts. A collection of 70 hand-crafted ChatGPT prompts for your marketing 🔥
+  You will find prompts to define a marketing strategy, improve your conversion rate, and create content here.
+  **If this is your first session, start with the README document**. It helps a lot.
+- We are thrilled to have you with us.
+  Dan and Sveta ❤️
+- [[README Onboarding to Marketing Mega-Prompts]]
+- Prompts Library
+- Find your next prompt here. Grouped by use case to make your life easier.
+- Strategy 🏹
+	- [[Define Your Value Ladder]]
+	- [[Define Your Marketing Funnel]]
+	- [[Plan Your MVP]]
+	- [[Define Your Positioning Story]]
+	- [[Describe Your Target Audience Persona]]
+	- [[Create a Storytelling Arch]]
+	- [[Define Your Tone of Voice]]
+	- [[Define Your Sales Offer and Its Objections]]
+	- [[Analyze Direct Competitors]]
+	- [[Find your 20/80]]
+	- [[Define Your Transformation]]
+	- [[Find Audience Segments to Scale]]
+	- [[Generate Your Acquisition Mix]]
+	- [[Define Your Value Proposition]]
+	- [[Differentiate Your Product]]
+	- [[Pick a High-level Marketing Strategy]]
+	-
+	-
+-
+- ## Operations ⚽️
+	- [[Get Honest Feedback On Your New Ideas]]
+	- [[Come Up With a Customer Interview Structure]]
+	- [[Roast Your Content]]
+	- [[Create a Virtual CMO]]
+	- [[Find a Problem Worth Solving]]
+	- [[Generate 10 Marketing Ideas]]
+	- [[Generate 10 Ideas to Engage Your Community]]
+	- [[Improve Your Value Proposition By Adding Critical Product Features]]
+	- [[Generate Name Variations for Your New Product]]
+	- [[Get a Marketing Metrics System]]
+	- [[Learn and Apply Marketing Frameworks]]
+	- [[Talk with a Coach for Solopreneurs]]
+	- [[Complete Market Research for Your Business]]
+	- [[Increase Your Startup Valuation]]
+	- [[Understand How Your Audience Perceives the Price of Your Product]]
+	- [[Describe Your Product Features Through Benefits]]
+	- [[Roast Your Content]]
+	- [[Improve Your Pricing]]
+	- [[Generate 10 Power Words For Your Landing Page]]
+	- [[Prioritize Your Marketing Tasks]]
+	- [[Get 5 Ideas on Scaling Your Business]]
+	- [[Introduce a Product Bundle to Increase Sales]]
+-
+- # Content Marketing 🤿
+	- [[Get Content Ideas from the Customer Journey]]
+	- [[Create a Detailed Plan For Your Content]]
+	- [[Check How SEO-Friendly Your Article Is]]
+	- [[Generate Different Titles for Your Article]]
+	- [[Complete a Keyword Research For My Business]]
+	- [[Generate SEO Opportunities]]
+	- [[Generate 5 Reddit Post Ideas]]
+- # Audience Building 🛹
+	- [[Generate 30 Tweet Ideas]]
+	- [[Generate Hook Tweet Variations]]
+	- [[Define Your Personal Positioning]]
+	- [[Write Hot Takes to Irritate People on Twitter]]
+	- [[Repurpose Your Long-Format Tweets]]
+	- [[Generate Newsletter Ideas]]
+	- [[Generate 5 LinkedIn Post Ideas]]
+	- [[Find Out Your Perfect Social Media Platform]]
+	- [[Generate 30 Tweet Ideas]]
+- # Marketing Funnel 🏂
+	- [[Outline Qualification Call Structure]]
+	- [[Create a Landing Page Structure]]
+	- [[Create a Cold Email Template]]
+	- [[Generate Side-Project Marketing Ideas]]
+	- [[Generate 5 Influencer Marketing Campaigns]]
+	- [[Generate Subject Lines For Your Emails]]
+	- [[Generate 15 Different Headings 1]]
+	- [[Outline Welcome Email Marketing Sequence]]
+	- [[Create Copy For Google Ads]]
+	- [[Generate 5 Instagram Ad Ideas]]
+	- [[Brainstorm Tactics to Grow Your Email List]]
+	- [[Plan Your Distribution]]
+	- [[Learn How to Get Your First 10 Paying Customers]]
+	- [[Brainstorm 10 Generators for SEO]]
+	- [[Generate 5 Automatic Email Sequence Ideas]]
+	- [[Generate 10 Short-format Video Ideas]]
+	- [[Generate 10 Hypotheses for Your TikTok]]
+-

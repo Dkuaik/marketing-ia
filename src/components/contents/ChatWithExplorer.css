@@ -1,0 +1,135 @@
+.chat-with-explorer {
+  display: flex;
+  height: 100vh;
+  width: 100vw;
+  background: var(--bg-gray-900);
+  position: relative;
+}
+
+.chat-section {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  background: var(--bg-gray-100);
+  overflow: auto;
+  position: relative;
+}
+
+.chat-controls {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  z-index: 100;
+  display: flex;
+  gap: 12px;
+}
+
+.prompting-tools-toggle {
+  padding: 10px 16px;
+  border: 2px solid var(--primary-blue);
+  border-radius: var(--radius-md);
+  background: var(--bg-white);
+  color: var(--primary-blue);
+  font-size: var(--font-size-sm);
+  font-weight: 600;
+  cursor: pointer;
+  transition: var(--transition-normal);
+  box-shadow: var(--shadow);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.prompting-tools-toggle:hover {
+  background: var(--bg-info);
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-lg);
+}
+
+.prompting-tools-toggle.active {
+  background: var(--primary-blue);
+  color: var(--text-white);
+}
+
+.prompting-tools-toggle.active:hover {
+  background: var(--primary-blue-hover);
+}
+
+/* Ajustar el chatbot para que se vea bien en el layout */
+.chat-section .chatbot-indava-container {
+  margin: 2rem auto;
+  max-width: 600px;
+  width: 90%;
+}
+
+/* Ajuste cuando ambos paneles están abiertos */
+.chat-with-explorer:has(.prompting-tools-panel:not(.collapsed)) .chat-section {
+  margin-left: 0;
+}
+
+/* Responsive design */
+@media (max-width: 1400px) {
+  .chat-section .chatbot-indava-container {
+    max-width: 500px;
+  }
+  
+  .chat-controls {
+    top: 10px;
+    right: 10px;
+  }
+  
+  .prompting-tools-toggle {
+    padding: 8px 12px;
+    font-size: 12px;
+  }
+}
+
+@media (max-width: 1200px) {
+  .chat-with-explorer {
+    flex-direction: column;
+  }
+  
+  .chat-section {
+    flex: 1;
+    min-height: calc(100vh - 60px);
+  }
+  
+  .chat-section .chatbot-indava-container {
+    margin: 1rem;
+    width: calc(100% - 2rem);
+    max-width: none;
+  }
+  
+  .chat-controls {
+    position: relative;
+    top: 0;
+    right: 0;
+    padding: 10px 20px;
+    background: var(--bg-white);
+    border-bottom: 1px solid var(--border-color);
+    justify-content: flex-end;
+  }
+  
+  /* En móvil, los paneles se superponen */
+  .prompting-tools-panel {
+    position: fixed;
+    z-index: 1001;
+  }
+}
+
+@media (max-width: 768px) {
+  .prompting-tools-toggle {
+    padding: 6px 10px;
+    font-size: 11px;
+  }
+  
+  .chat-section .chatbot-indava-container {
+    margin: 0.5rem;
+    width: calc(100% - 1rem);
+  }
+  
+  .prompting-tools-panel {
+    width: 90vw;
+    left: 5vw;
+  }
+}

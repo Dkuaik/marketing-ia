@@ -1,0 +1,345 @@
+.file-preview-tooltip {
+  position: fixed;
+  top: 20px;
+  left: 120px;
+  background: var(--bg-secondary, #1e1e1e);
+  border: 1px solid var(--border-color, #333);
+  border-radius: 8px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.4);
+  width: 400px;
+  max-height: 600px;
+  overflow: hidden;
+  z-index: 10000;
+  color: var(--text-primary, #e0e0e0);
+  font-family: 'Monaco', 'Menlo', 'Ubuntu Mono', monospace;
+  font-size: 12px;
+  backdrop-filter: blur(10px);
+}
+
+.preview-header {
+  background: var(--bg-tertiary, #2d2d2d);
+  padding: 8px 12px;
+  border-bottom: 1px solid var(--border-color, #333);
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+
+.preview-title {
+  font-weight: bold;
+  font-size: 13px;
+  color: var(--accent-color, #4CAF50);
+}
+
+.preview-subtitle {
+  font-size: 10px;
+  color: var(--text-secondary, #888);
+  margin-top: 2px;
+}
+
+.preview-content {
+  padding: 8px;
+  overflow-y: auto;
+  max-height: 520px;
+}
+
+.preview-loading,
+.preview-error {
+  padding: 20px;
+  text-align: center;
+  color: var(--text-secondary, #888);
+}
+
+.preview-error {
+  color: var(--error-color, #f44336);
+}
+
+/* Secciones */
+.frontmatter-section,
+.references-section,
+.content-section {
+  margin-bottom: 12px;
+  border: 1px solid var(--border-light, #444);
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.section-title {
+  background: var(--bg-tertiary, #2d2d2d);
+  padding: 6px 8px;
+  font-weight: bold;
+  font-size: 11px;
+  color: var(--accent-color, #4CAF50);
+  border-bottom: 1px solid var(--border-light, #444);
+}
+
+/* Frontmatter */
+.frontmatter-content {
+  padding: 4px;
+}
+
+.frontmatter-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  padding: 3px 4px;
+  margin: 2px 0;
+  border-radius: 3px;
+  cursor: grab;
+  transition: background-color 0.2s;
+}
+
+.frontmatter-item:hover {
+  background: var(--hover-bg, #333);
+}
+
+.frontmatter-item:active {
+  cursor: grabbing;
+}
+
+.fm-key {
+  color: var(--accent-color, #4CAF50);
+  font-weight: bold;
+  min-width: 60px;
+}
+
+.fm-value {
+  color: var(--text-primary, #e0e0e0);
+  word-break: break-word;
+  white-space: pre-wrap;
+}
+
+/* Referencias */
+.references-content {
+  padding: 4px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+
+.reference-item {
+  background: var(--bg-quaternary, #3d3d3d);
+  padding: 2px 6px;
+  border-radius: 12px;
+  font-size: 10px;
+  color: var(--link-color, #64B5F6);
+  cursor: grab;
+  transition: all 0.2s;
+  border: 1px solid var(--border-light, #444);
+}
+
+.reference-item:hover {
+  background: var(--link-color, #64B5F6);
+  color: var(--bg-primary, #121212);
+  transform: translateY(-1px);
+}
+
+.reference-item:active {
+  cursor: grabbing;
+}
+
+/* Nodos de contenido */
+.content-nodes {
+  padding: 4px;
+}
+
+.preview-node {
+  margin: 2px 0;
+  border-radius: 3px;
+  transition: background-color 0.2s;
+}
+
+.preview-node:hover {
+  background: var(--hover-bg, #333);
+}
+
+.node-header {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 3px 4px;
+  cursor: grab;
+  border-radius: 3px;
+}
+
+.node-header:active {
+  cursor: grabbing;
+}
+
+.node-header[draggable="true"]:hover {
+  background: var(--active-bg, #404040);
+}
+
+.node-type {
+  background: var(--type-bg, #555);
+  padding: 1px 4px;
+  border-radius: 2px;
+  font-size: 9px;
+  font-weight: bold;
+  text-transform: uppercase;
+  min-width: 40px;
+  text-align: center;
+}
+
+/* Colores por tipo de nodo */
+.preview-node.header .node-type {
+  background: var(--header-color, #FF6B6B);
+  color: white;
+}
+
+.preview-node.list_item .node-type {
+  background: var(--list-color, #4ECDC4);
+  color: white;
+}
+
+.preview-node.text .node-type {
+  background: var(--text-color, #45B7D1);
+  color: white;
+}
+
+.preview-node.image .node-type {
+  background: var(--image-color, #96CEB4);
+  color: white;
+}
+
+.preview-node.link .node-type {
+  background: var(--link-color, #FFEAA7);
+  color: #333;
+}
+
+.preview-node.reference .node-type {
+  background: var(--ref-color, #DDA0DD);
+  color: white;
+}
+
+.node-level {
+  background: var(--level-bg, #666);
+  padding: 1px 3px;
+  border-radius: 2px;
+  font-size: 8px;
+  color: white;
+  min-width: 20px;
+  text-align: center;
+}
+
+.node-content {
+  flex: 1;
+  color: var(--text-primary, #e0e0e0);
+  font-size: 11px;
+  line-height: 1.3;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.node-refs,
+.node-metadata,
+.node-children-count {
+  background: var(--badge-bg, #555);
+  padding: 1px 3px;
+  border-radius: 2px;
+  font-size: 8px;
+  color: var(--badge-text, #fff);
+}
+
+.node-refs {
+  background: var(--link-color, #64B5F6);
+}
+
+.node-metadata {
+  background: var(--warning-color, #FF9800);
+}
+
+.node-children-count {
+  background: var(--success-color, #4CAF50);
+}
+
+.node-children {
+  border-left: 1px solid var(--border-light, #444);
+  margin-left: 8px;
+  padding-left: 4px;
+}
+
+/* Niveles de indentación */
+.preview-node.level-0 {
+  border-left: 2px solid var(--accent-color, #4CAF50);
+  padding-left: 4px;
+}
+
+.preview-node.level-1 {
+  border-left: 2px solid var(--secondary-color, #2196F3);
+  padding-left: 4px;
+}
+
+.preview-node.level-2 {
+  border-left: 2px solid var(--tertiary-color, #FF9800);
+  padding-left: 4px;
+}
+
+.preview-node.level-3 {
+  border-left: 2px solid var(--quaternary-color, #9C27B0);
+  padding-left: 4px;
+}
+
+/* Scrollbar personalizada */
+.preview-content::-webkit-scrollbar {
+  width: 6px;
+}
+
+.preview-content::-webkit-scrollbar-track {
+  background: var(--bg-secondary, #1e1e1e);
+}
+
+.preview-content::-webkit-scrollbar-thumb {
+  background: var(--border-color, #333);
+  border-radius: 3px;
+}
+
+.preview-content::-webkit-scrollbar-thumb:hover {
+  background: var(--text-secondary, #666);
+}
+
+/* Animaciones */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.file-preview-tooltip {
+  animation: fadeIn 0.2s ease-out;
+}
+
+/* Responsivo */
+@media (max-width: 768px) {
+  .file-preview-tooltip {
+    width: 300px;
+    max-height: 400px;
+    top: 10px;
+    right: 10px;
+  }
+  
+  .preview-content {
+    max-height: 320px;
+  }
+}
+
+@media (max-width: 480px) {
+  .file-preview-tooltip {
+    width: 280px;
+    max-height: 350px;
+    top: 5px;
+    right: 5px;
+    left: 5px;
+    width: calc(100% - 10px);
+  }
+  
+  .preview-content {
+    max-height: 270px;
+  }
+}
