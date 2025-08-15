@@ -1,17 +1,17 @@
 ---
-import ChatWithExplorer from '../components/contents/ChatWithExplorer.jsx';
 import '../global.css';
+import App from '../components/App.tsx';
 ---
 
-<html lang="en">
-	<head>
-		<meta charset="utf-8" />
-		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-		<meta name="viewport" content="width=device-width" />
-		<meta name="generator" content={Astro.generator} />
-		<title>Marketing Automation Chatbot</title>
-	</head>
-	<body>
-		<ChatWithExplorer client:load />
-	</body>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width" />
+    <meta name="generator" content={Astro.generator} />
+    <title>Marketing Automation</title>
+  </head>
+  <body>
+    <App client:load />
+  </body>
 </html>

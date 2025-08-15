@@ -1,0 +1,115 @@
+---
+const title = 'Marketing Playbook Analyzer';
+const description = 'Análisis interactivo del Marketing Playbook con 342 recursos de marketing';
+---
+
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{title}</title>
+  <meta name="description" content={description}>
+  <script src="https://unpkg.com/react@18/umd/react.development.js"></script>
+  <script src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    .line-clamp-3 {
+      display: -webkit-box;
+      -webkit-line-clamp: 3;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+  </style>
+</head>
+<body>
+  <div id="playbook-app">
+    <div class="min-h-screen bg-gray-50">
+      <div class="max-w-7xl mx-auto">
+        <div class="bg-white shadow-sm mb-8">
+          <div class="px-6 py-8">
+            <h1 class="text-3xl font-bold text-gray-900 mb-4">
+              Marketing Playbook Analyzer
+            </h1>
+            <p class="text-lg text-gray-600 max-w-3xl">
+              Explora y analiza nuestra colección de <strong>342 recursos de marketing</strong> 
+              incluyendo frameworks, prompts, templates, estrategias y más. 
+              Cada recurso ha sido procesado y categorizado automáticamente para facilitar su búsqueda y uso.
+            </p>
+            <div class="mt-4">
+              <p class="text-sm text-gray-500">
+                📁 JSON generado: <code>marketing-playbook-analyzed.json</code>
+              </p>
+            </div>
+          </div>
+        </div>
+        
+        <div class="bg-white rounded-lg shadow p-6">
+          <h2 class="text-xl font-bold mb-4">Archivo JSON Generado</h2>
+          <p class="text-gray-600 mb-4">
+            Se ha generado exitosamente un archivo JSON con el análisis de todos los archivos markdown 
+            de la carpeta <code>/marketingPlaybook</code>. El archivo contiene 342 items procesados 
+            con la siguiente estructura:
+          </p>
+          
+          <div class="bg-gray-50 p-4 rounded border">
+            <pre class="text-sm text-gray-700 overflow-x-auto"><code>{`{
+  "id": "1",
+  "title": "Título del recurso",
+  "type": "framework|prompt|task|template|etc",
+  "content": "Contenido principal extraído del markdown",
+  "filename": "nombre-del-archivo.md",
+  "metadata": {...},
+  "references": ["referencias", "encontradas"],
+  "shortDescription": "Descripción corta",
+  "author": "Autor del recurso",
+  "complexity": "Easy|Medium|Hard",
+  "useCase": "Caso de uso",
+  "productStage": "Etapa del producto",
+  "contentType": "Tipo de contenido"
+}`}</code></pre>
+          </div>
+          
+          <div class="mt-6 grid grid-cols-1 md:grid-cols-3 gap-4">
+            <div class="bg-blue-50 p-4 rounded">
+              <h3 class="font-semibold text-blue-800">Total procesados</h3>
+              <p class="text-2xl font-bold text-blue-600">342 archivos</p>
+            </div>
+            <div class="bg-green-50 p-4 rounded">
+              <h3 class="font-semibold text-green-800">Frameworks</h3>
+              <p class="text-2xl font-bold text-green-600">65 items</p>
+            </div>
+            <div class="bg-yellow-50 p-4 rounded">
+              <h3 class="font-semibold text-yellow-800">Mega-Prompts</h3>
+              <p class="text-2xl font-bold text-yellow-600">72 items</p>
+            </div>
+          </div>
+          
+          <div class="mt-6">
+            <h3 class="font-semibold mb-2">Tipos de contenido encontrados:</h3>
+            <div class="flex flex-wrap gap-2">
+              <span class="bg-blue-100 text-blue-800 px-3 py-1 rounded">framework (65)</span>
+              <span class="bg-orange-100 text-orange-800 px-3 py-1 rounded">workbook (107)</span>
+              <span class="bg-pink-100 text-pink-800 px-3 py-1 rounded">marketing mega-prompt (72)</span>
+              <span class="bg-gray-100 text-gray-800 px-3 py-1 rounded">resource (84)</span>
+              <span class="bg-green-100 text-green-800 px-3 py-1 rounded">prompt (5)</span>
+              <span class="bg-yellow-100 text-yellow-800 px-3 py-1 rounded">task (2)</span>
+              <span class="bg-purple-100 text-purple-800 px-3 py-1 rounded">template (3)</span>
+              <span class="bg-red-100 text-red-800 px-3 py-1 rounded">checklist (2)</span>
+              <span class="bg-indigo-100 text-indigo-800 px-3 py-1 rounded">strategy (2)</span>
+            </div>
+          </div>
+          
+          <div class="mt-6 p-4 bg-green-50 rounded border">
+            <h3 class="font-semibold text-green-800 mb-2">✅ Análisis completado</h3>
+            <p class="text-green-700">
+              El archivo <code>marketing-playbook-analyzed.json</code> ha sido generado exitosamente 
+              en la carpeta <code>public/</code> y contiene toda la información estructurada 
+              de los 342 recursos de marketing analizados.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
